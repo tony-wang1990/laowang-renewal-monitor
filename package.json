@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Renewal monitor for overseas cards & VPS: expiry reminders, multi-currency FX, Docker one-click deploy","license":"MIT","main":"server.js","name":"laowang-renewal-monitor","scripts":{"start":"node server.js"},"version":"0.1.0"}
