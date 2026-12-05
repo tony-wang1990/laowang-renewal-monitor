@@ -50,7 +50,7 @@ docker compose up -d --build
 
 ## 演示
 
-- 在线演示：https://renewal-demo.199060.xyz（部署后更新）
+- 在线演示：https://renew-demo.199060.xyz（待绑定：DNS + NPM 反代尚未配置，见下方说明）
 - 本地演示：`docker compose up -d --build` 后打开 http://localhost:38104
 
 ## API（供二次开发）
@@ -127,7 +127,7 @@ Open http://your-server-ip:38104. Data lives in `./data/items.json` (mounted vol
 
 ## Demo
 
-- Live demo: https://renewal-demo.199060.xyz (updated after deploy)
+- Live demo: https://renew-demo.199060.xyz (pending: DNS + NPM reverse proxy not yet configured)
 - Local demo: `docker compose up -d --build`, then open http://localhost:38104
 
 ## API
